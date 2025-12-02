@@ -1,3 +1,10 @@
 img{
     height: auto; alt: calc();
 }
+h2{
+    color: red;
+}
+p{
+
+    font-style: unset;
+}
